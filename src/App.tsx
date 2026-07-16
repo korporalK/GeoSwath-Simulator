@@ -215,6 +215,16 @@ function App() {
               />
             )}
           </div>
+
+          <div className="side-panel-footer">
+            <div className="esri-india-brand">
+              <svg className="esri-logo-icon" viewBox="0 0 40 40" width="22" height="22">
+                <path d="M20 2C10.1 2 2 10.1 2 20s8.1 18 18 18 18-8.1 18-18S29.9 2 20 2zm0 4c2.5 0 4.8.8 6.7 2.2L12.3 22.7c-1-1.7-1.5-3.6-1.5-5.7 0-6.1 4.9-11 11-11h8.2zM20 34c-2.5 0-4.8-.8-6.7-2.2l14.4-14.5c1 1.7 1.5 3.6 1.5 5.7 0 6.1-4.9 11-11 11h-8.2z" fill="#0079c1"/>
+              </svg>
+              <span className="esri-wordmark">esri<span className="india-sub"> India</span></span>
+            </div>
+            <span className="esri-footer-tech">ArcGIS Maps SDK</span>
+          </div>
         </aside>
 
         <button
