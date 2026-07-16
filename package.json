@@ -11,15 +11,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "cesium": "^1.140.0",
-    "leaflet": "^1.9.4",
+    "@arcgis/core": "^5.1.12",
     "react": "^19.2.5",
-    "react-dom": "^19.2.5",
-    "vite-plugin-cesium": "^1.2.23"
+    "react-dom": "^19.2.5"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/leaflet": "^1.9.21",
     "@types/node": "^24.12.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
